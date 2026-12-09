@@ -26,6 +26,9 @@ header{position:absolute;inset:0 0 auto;z-index:20}
 .hero p{font-size:19px;color:var(--mut);margin:26px 0 0;max-width:460px}
 .arch{border-radius:999px 999px 0 0;overflow:hidden;position:relative}
 .arch svg{display:block;width:100%;height:100%}
+.arch>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s}.ap:hover .arch>img{transform:scale(1.05)}
+.arch .stamp{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);background:var(--bg,#F6EFE6);padding:8px 16px;border-radius:999px;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.kstrip{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:18px;align-items:end;margin-top:60px}.kstrip figure{margin:0;overflow:hidden;position:relative}.kstrip img{width:100%;height:100%;object-fit:cover;display:block}.kstrip .s1{aspect-ratio:3/4;border-radius:999px 999px 0 0}.kstrip .s2{aspect-ratio:16/10}.kstrip .s3{aspect-ratio:1;border-radius:50%}.kstrip figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-size:13px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .hero .arch{aspect-ratio:4/5}
 .strip{height:60px}
 /* поиск */
@@ -76,6 +79,7 @@ section{padding:110px 0}
 .pay{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pay label{border:1.5px solid var(--ln);border-radius:14px;padding:12px;cursor:pointer;font-size:14px;background:#fff}.pay label:has(input:checked){border-color:var(--tc);background:#FCEDE4}.pay input{accent-color:var(--tc)}
 footer{padding:40px 0;font-size:14px;color:var(--mut)}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .rv{opacity:0;transform:translateY(30px);transition:.9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.kstrip{grid-template-columns:1fr 1fr}.kstrip .s2{grid-column:1/-1;order:-1}}
 @media(max-width:960px){.hd nav{display:none}.hero,.loc,.chk{grid-template-columns:1fr}.hero{padding-top:100px;gap:20px}.hero .arch{aspect-ratio:1;max-width:420px}
  .bar{grid-template-columns:1fr 1fr}.bar>div:nth-child(2){border:0}.bar>div:nth-child(3){grid-column:1/-1;border-top:1px solid var(--ln);border-radius:0}.bar .btn{grid-column:1/-1}
  .mons{grid-template-columns:1fr}.mons .mon:nth-child(2){display:none}.aps{grid-template-columns:1fr 1fr}.rev{grid-template-columns:1fr;padding:40px 26px}.rev .sc{font-size:80px}section{padding:80px 0}.chk .r{padding:26px 20px}}
@@ -99,7 +103,8 @@ footer{padding:40px 0;font-size:14px;color:var(--mut)}footer .w{display:flex;jus
 
 <section id="loc" style="padding-top:0"><div class="w loc"><div class="arch rv" style="aspect-ratio:1" id="la"></div>
 <div class="rv"><h2 style="font-size:clamp(36px,4.4vw,60px)">Старый город — за порогом</h2><p style="color:var(--mut);margin-top:16px">Дом стоит на тихой площади у церкви Святого Луки. Утром — кофе под звон колоколов, вечером — закат над заливом с крепостной стены.</p>
-<ul><li><span>Морские ворота</span><b>2 мин пешком</b></li><li><span>Крепость Святого Ивана</span><b>8 мин</b></li><li><span>Пляж и набережная</span><b>5 мин</b></li><li><span>Аэропорт Тиват</span><b>15 мин · трансфер € 25</b></li></ul></div></div></section>
+<ul><li><span>Морские ворота</span><b>2 мин пешком</b></li><li><span>Крепость Святого Ивана</span><b>8 мин</b></li><li><span>Пляж и набережная</span><b>5 мин</b></li><li><span>Аэропорт Тиват</span><b>15 мин · трансфер € 25</b></li></ul></div></div>
+<div class="w kstrip"><figure class="s1 rv"><img src="img/p7.webp" alt="Улочка старого города на закате" loading="lazy"><figcaption>Улица Пьяцца — вечером</figcaption></figure><figure class="s2 rv"><img src="img/p5.webp" alt="Марина Котора" loading="lazy"><figcaption>Марина, 6 минут</figcaption></figure><figure class="s3 rv"><img src="img/p3.webp" alt="Звёздное небо над заливом" loading="lazy"></figure></div></section>
 
 <section id="rev" style="padding-top:0"><div class="w"><div class="rev rv"><div><div class="sc">9,7</div><p style="opacity:.75">средняя оценка гостей<br>на основе 386 отзывов</p></div><div><q id="rq"></q><p style="margin-top:18px;opacity:.75" id="ra"></p><div class="nv" id="rn"></div></div></div></div></section>
 </main>
@@ -109,12 +114,14 @@ footer{padding:40px 0;font-size:14px;color:var(--mut)}footer .w{display:flex;jus
 <div class="ov" id="ov"><div class="chk" id="chk"></div></div>
 <script>
 const $=id=>document.getElementById(id);
+const APH=['p12','p17','p18','p16'];
+const pic=(src,pos='50% 50%')=>`<img src="img/${src}.webp" alt="" style="object-position:${pos}">`;
 function scene(v,c=['#E9A07A','#C4572F','#1F5673']){const [a,b,s]=c;return `<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="${a}"/>
  ${v===0?`<path d="M0 260 L80 150 L150 220 L240 90 L330 200 L400 140 V330 H0Z" fill="#7C8A86"/><rect y="320" width="400" height="180" fill="${s}"/><g fill="#EAD9C6"><rect x="30" y="250" width="90" height="80"/><rect x="140" y="230" width="70" height="100"/><rect x="230" y="260" width="110" height="70"/></g><g fill="${b}"><path d="M30 250 l45 -26 45 26z"/><path d="M140 230 l35 -22 35 22z"/><path d="M230 260 l55 -28 55 28z"/></g><path d="M170 208 v-40 l10 -14 10 14 v40" fill="#EAD9C6"/><circle cx="320" cy="80" r="34" fill="#FBF4EA" opacity=".7"/>`:
  v===1?`<rect width="400" height="500" fill="#EAD9C6"/><path d="M90 500 V200 a110 110 0 0 1 220 0 V500" fill="${s}"/><path d="M90 380 h220" stroke="#FBF4EA" stroke-width="3"/><rect x="0" y="420" width="400" height="80" fill="${b}"/><rect x="40" y="380" width="70" height="40" fill="#7A5A3E"/><circle cx="330" cy="370" r="40" fill="#6F8F6B"/><rect x="326" y="400" width="8" height="30" fill="#7A5A3E"/>`:
  v===2?`<rect width="400" height="500" fill="#F3E6D6"/><rect x="0" y="330" width="400" height="170" fill="#D8C2A8"/><rect x="60" y="250" width="280" height="90" rx="10" fill="#FBF4EA"/><rect x="60" y="230" width="280" height="30" rx="8" fill="${b}"/><rect x="80" y="210" width="80" height="30" rx="12" fill="#fff"/><rect x="240" y="210" width="80" height="30" rx="12" fill="#fff"/><path d="M150 40 V170 a50 50 0 0 0 100 0 V40" fill="${s}"/><path d="M200 40 V210" stroke="#F3E6D6" stroke-width="3"/>`:
  `<rect width="400" height="500" fill="${s}"/><circle cx="200" cy="170" r="80" fill="${a}"/><path d="M0 300 C100 270 300 330 400 290 V500 H0Z" fill="#163F55"/><g stroke="#FBF4EA" opacity=".5" stroke-width="2"><path d="M60 360 h80M200 390 h120M90 430 h160"/></g><path d="M0 280 L120 200 L200 260 L300 180 L400 250 V300 H0Z" fill="#2B1E17" opacity=".55"/>`}</svg>`}
-$('ha').innerHTML=scene(0);$('la').innerHTML=scene(3);
+$('ha').innerHTML=pic('p10','50% 60%')+'<span class="stamp">с 1647 года</span>';$('la').innerHTML=pic('p0','50% 40%');
 const AP=[['Капитанская','Студия с видом на площадь',2,45,0,['#E9A07A','#C4572F','#1F5673'],'28 м² · 1 кровать'],['Арка','С каменной аркой и кухней',3,65,1,['#B9D0D6','#1F5673','#C4572F'],'40 м² · 1 спальня'],['Терраса','Своя терраса на крыше',4,95,2,['#F2C7A5','#1F5673','#C4572F'],'55 м² · 2 спальни'],['Лоджия Бока','Пентхаус с видом на залив',5,140,3,['#EBD9B4','#C4572F','#1F5673'],'80 м² · 2 спальни']];
 /* занятость: детерминированная */
 const t0=new Date();t0.setHours(0,0,0,0);
@@ -145,13 +152,13 @@ $('gm').onclick=e=>{e.stopPropagation();S.g=Math.max(1,S.g-1);$('gv').textConten
 $('bs').onclick=()=>{if(!S.a||!S.b){$('cal').classList.add('op');cal();return}$('cal').classList.remove('op');$('aps').scrollIntoView({behavior:'smooth'})};
 function aps(){const n=nights();let fr=0;
  $('apl').innerHTML=AP.map((a,i)=>{const cap=S.g<=a[2],free=freeFor(i),ok=cap&&free;if(ok)fr++;
-  return `<article class="ap rv in${ok?'':' na'}"><div class="arch">${scene(a[4],a[5])}</div><h3>${a[0]}</h3><span class="m">${a[1]} · ${a[6]} · до ${a[2]} гостей</span>
+  return `<article class="ap rv in${ok?'':' na'}"><div class="arch">${pic(APH[a[4]%4])}</div><h3>${a[0]}</h3><span class="m">${a[1]} · ${a[6]} · до ${a[2]} гостей</span>
   <span class="tot">${!cap?'Не подходит для '+S.g+' гостей':!free?'Занято на эти даты':n?`${n} ноч. — € ${priceFor(i).toLocaleString('ru-RU')}`:''}</span>
   <div class="row"><span class="p">€ ${a[3]} <small>/ ночь от</small></span><button class="btn" data-i="${i}">${n?'Забронировать':'Выбрать даты'}</button></div></article>`}).join('');
  $('apsub').textContent=n?`${fd(S.a)} — ${fd(S.b)}, ${S.g} гост. · свободно ${fr} из ${AP.length}`:'Выберите даты — и мы покажем, какие апартаменты свободны и сколько будет стоить проживание.'}
 $('apl').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;if(!nights()){$('cal').classList.add('op');cal();scrollTo({top:$('cal').getBoundingClientRect().top+scrollY-200,behavior:'smooth'});return}openC(+b.dataset.i)};
 function openC(i){const a=AP[i],n=nights(),p=priceFor(i),cl=35,tax=Math.round(1.5*S.g*n);
- $('chk').innerHTML=`<button class="x" id="cx" aria-label="Закрыть">×</button><div class="l"><div class="arch">${scene(a[4],a[5])}</div><h3 style="font-size:30px">${a[0]}</h3><span style="color:var(--mut);font-size:15px">${fd(S.a)} — ${fd(S.b)} · ${S.g} гост.</span>
+ $('chk').innerHTML=`<button class="x" id="cx" aria-label="Закрыть">×</button><div class="l"><div class="arch">${pic(APH[a[4]%4])}</div><h3 style="font-size:30px">${a[0]}</h3><span style="color:var(--mut);font-size:15px">${fd(S.a)} — ${fd(S.b)} · ${S.g} гост.</span>
  <table><tr><td>Проживание, ${n} ноч.</td><td>€ ${p}</td></tr><tr><td>Уборка</td><td>€ ${cl}</td></tr><tr><td>Туристический налог</td><td>€ ${tax}</td></tr><tr><td>Комиссия сервиса</td><td style="color:#2E8B57">€ 0</td></tr><tr class="t"><td>Итого</td><td>€ ${(p+cl+tax).toLocaleString('ru-RU')}</td></tr></table>
  <p style="font-size:13px;color:var(--mut)">Бесплатная отмена до ${fd(new Date(S.a.getTime()-7*864e5))}.</p></div>
  <form class="r" id="cf" novalidate><h3 style="font-size:28px">Ваши данные</h3><input placeholder="Имя и фамилия*" required><input placeholder="E-mail*" type="email" required><input placeholder="Телефон / WhatsApp"><textarea rows="2" placeholder="Время прибытия, пожелания"></textarea>
