@@ -1,11 +1,15 @@
-Фото: CC0 / public domain (StockSnap, WordPress Photo Directory, Wikimedia Commons через Openverse). Атрибуция не требуется.
+Фото: Wikimedia Commons под лицензиями CC BY / CC BY-SA (автор и лицензия указаны), а также CC0.
 
-p0.webp  Panoramic view of the Bay of Kotor. Montenegro. — olgakuligina (wordpress, cc0) https://wordpress.org/photos/photo/78769a5c8a/
-p7.webp  Street Architecture — Sergei Gussev (stocksnap, cc0) https://stocksnap.io/photo/street-architecture-FAZ1PASRG3
-p10.webp  Street Architecture — Sergei Gussev (stocksnap, cc0) https://stocksnap.io/photo/street-architecture-YALETRSLHN
-p12.webp  Apartment Bed — Medhat Ayad (stocksnap, cc0) https://stocksnap.io/photo/apartment-bed-EGXWIV409M
+mist.webp  «Perast, Bahía de Kotor, Montenegro, 2014-04-19, DD 34.JPG» — Diego Delso, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Perast,_Bah%C3%ADa_de_Kotor,_Montenegro,_2014-04-19,_DD_34.JPG
+court.webp  «Brooms over the Old Town of Kotor 02.jpg» — Milica Buha, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Brooms_over_the_Old_Town_of_Kotor_02.jpg
+alley.webp  «Old Town Kotor - panoramio (1).jpg» — Alexey Komarov, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Old_Town_Kotor_-_panoramio_(1).jpg
+bay.webp  «View of Kotor bay and old town.jpg» — Jaakko Luttinen, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:View_of_Kotor_bay_and_old_town.jpg
+house.webp  «Bay of Kotor - Stoliv - 1.jpg» — Ingo Mehling, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Bay_of_Kotor_-_Stoliv_-_1.jpg
+roofs.webp  «Old Town Kotor - panoramio.jpg» — Alexey Komarov, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Old_Town_Kotor_-_panoramio.jpg
+dusk.webp  «Kotor bay sunset P1015251mod.jpg» — JYB Devot, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Kotor_bay_sunset_P1015251mod.jpg
+canopy.webp  «Canopy bed of Amantaka Suite in Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg» — Basile Morin, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg
+suite.webp  «Canopy bed and wardrobes in Khan Pool Suite at Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg» — Basile Morin, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Canopy_bed_and_wardrobes_in_Khan_Pool_Suite_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg
+
+Кроме того (CC0 / public domain, StockSnap, атрибуция не требуется):
 p18.webp  Window View — Sergei Gussev (stocksnap, cc0) https://stocksnap.io/photo/window-view-VTNNBQLDPH
-p3.webp  Cathedral of Saint Tryphon, Kotor, Montenegro, 2012 — Tumi-1983 (wikimedia, cc0) https://commons.wikimedia.org/w/index.php?curid=26055625
-p5.webp  Perast 2012 — Tumi-1983 (wikimedia, cc0) https://commons.wikimedia.org/w/index.php?curid=26055211
-p17.webp  Flower Vase — Tarren Bailey (stocksnap, cc0) https://stocksnap.io/photo/flower-vase-3DGVP8U32G
 p16.webp  Bed Bedroom — Kelly Ishmael (stocksnap, cc0) https://stocksnap.io/photo/bed-bedroom-UJCTKDCTXC
