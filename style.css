@@ -26,7 +26,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* ГЕРОЙ */
 .hero{height:230vh;position:relative}
 .hero-pin{position:sticky;top:0;height:100svh;overflow:hidden}
-.arch{position:absolute;inset:0;clip-path:inset(15vh 34vw 9vh 34vw round 16vw 16vw 0 0);will-change:clip-path}
+.arch{--t:15vh;--x:34vw;--b:9vh;--rd:16vw;position:absolute;inset:0;clip-path:inset(var(--t) var(--x) var(--b) var(--x) round var(--rd) var(--rd) 0 0);will-change:clip-path}
 .arch img{transform:scale(1.12);transform-origin:50% 60%}
 .hero-t{position:absolute;left:var(--pad);bottom:9vh;font:400 clamp(64px,9.5vw,170px)/.86 var(--f-d);letter-spacing:.02em;z-index:2}
 .hero-k{position:absolute;left:var(--pad);top:22vh;font-size:14px;line-height:1.5;color:var(--ink-2);z-index:2}
@@ -115,7 +115,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (max-width:900px){
   body{font-size:16px}
   .nav-l{display:none}.nav{gap:16px}.nav-cta{margin-left:auto}
-  .arch{clip-path:inset(18vh 14vw 24vh 14vw round 36vw 36vw 0 0)}
+  .arch{--t:18vh;--x:14vw;--b:24vh;--rd:36vw}
   .hero-t{bottom:8vh;font-size:clamp(56px,17vw,90px)}
   .hero-k{top:auto;bottom:calc(8vh + 2 * clamp(56px,17vw,90px) * .86 + 18px)}
   .hero-s,.hero-cue{display:none}

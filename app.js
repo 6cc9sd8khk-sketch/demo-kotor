@@ -18,7 +18,7 @@ if(!reduce){
   /* арка раскрывается во весь экран */
   const arch=$('#arch');
   gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom bottom',scrub:.6}})
-    .to(arch,{clipPath:'inset(0vh 0vw 0vh 0vw round 0vw 0vw 0vw 0vw)',ease:'power2.inOut',duration:1},0)
+    .to(arch,{'--t':'0vh','--x':'0vw','--b':'0vh','--rd':'0vw',ease:'power2.inOut',duration:1},0)
     .to('.arch img',{scale:1,ease:'none',duration:1},0)
     .to(['.hero-k','.hero-s','.hero-cue'],{opacity:0,duration:.3},0)
     .to('.hero-t',{color:'#E9E8E3',duration:.4},.55)
