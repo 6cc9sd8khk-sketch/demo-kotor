@@ -7,7 +7,7 @@
 <meta name="description" content="Четыре апартамента в каменном доме 1647 года внутри крепостных стен Котора. Бронирование напрямую у хозяйки, без комиссии.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Commissioner:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231F3A33'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11' fill='none' stroke='%23E9E8E3' stroke-width='2'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -33,52 +33,80 @@
 </section>
 
 <section class="intro" id="intro">
-  <p class="intro-t">Толстые стены, которые держат прохладу в августе. Утро под колокола церкви Святого Луки. Вечером — терраса и залив за крышами. Мы принимаем гостей так, как принимали бы друзей: напрямую, без посредников.</p>
-  <dl class="facts">
-    <div><dt>9,7</dt><dd>средняя оценка, 386 отзывов</dd></div>
-    <div><dt>0&nbsp;€</dt><dd>комиссии при бронировании напрямую</dd></div>
-    <div><dt>1 час</dt><dd>обычно столько ждать ответа Милы</dd></div>
-  </dl>
+  <div class="intro-l">
+    <p class="intro-t">Толстые стены, которые держат прохладу в августе. Утро под колокола церкви Святого Луки. Вечером — терраса и залив за крышами. Мы принимаем гостей так, как принимали бы друзей: напрямую, без посредников.</p>
+    <p class="intro-s">Дом построил капитан Божо Ивелич в 1763 году. Мы — его потомки в шестом поколении — восстановили своды, ставни и каменную лестницу и оставили четыре апартамента для гостей.</p>
+    <dl class="facts">
+      <div><dt>9,7</dt><dd>средняя оценка, 386 отзывов</dd></div>
+      <div><dt>0&nbsp;€</dt><dd>комиссии при бронировании напрямую</dd></div>
+      <div><dt>1 час</dt><dd>обычно столько ждать ответа Милы</dd></div>
+    </dl>
+  </div>
+  <div class="intro-c">
+    <figure class="ic-a arch-s"><img src="img/balcony.webp" alt="Каменный фасад с кованым балконом и цветами" loading="lazy"></figure>
+    <figure class="ic-b"><img src="img/lion.webp" alt="Каменный лев на набережной Пераста, за ним остров в заливе" loading="lazy"><figcaption>Пераст — 20 минут на лодке</figcaption></figure>
+  </div>
 </section>
 
 <!-- АПАРТАМЕНТЫ -->
 <section class="rooms" id="rooms">
-  <h2 class="h2">Апартаменты</h2>
-  <div class="room" data-room="cap">
-    <figure class="arch-s"><img src="img/canopy.webp" alt="Спальня с кроватью под белым балдахином" loading="lazy"></figure>
-    <div class="room-b">
+  <div class="r-head">
+    <h2 class="h2">Апартаменты</h2>
+    <p>Четыре разных квартиры в одном доме: от комнаты для двоих до этажа с лоджией для семьи. Цена ниже, чем на сервисах, — потому что без комиссии.</p>
+  </div>
+  <div class="r-grid">
+    <article class="room" data-room="cap">
+      <figure class="arch-s"><img src="img/canopy.webp" alt="Спальня с кроватью под белым балдахином" loading="lazy"></figure>
       <h3>Капитанская</h3>
-      <p>Первый этаж с окнами на площадь. Кровать под балдахином, каменная ниша, где капитан держал судовые журналы.</p>
+      <p>Первый этаж с окнами на площадь. Кровать под балдахином и каменная ниша, где капитан держал судовые журналы.</p>
       <ul class="spec"><li>28 м²</li><li>до 2 гостей</li><li>от 45 € за ночь</li></ul>
       <button class="lnk" data-pick="Капитанская">Выбрать даты</button>
-    </div>
-  </div>
-  <div class="room rev" data-room="arka">
-    <figure class="arch-s"><img src="img/suite.webp" alt="Вид на спальню через проём между двумя шкафами" loading="lazy"></figure>
-    <div class="room-b">
+    </article>
+    <article class="room" data-room="arka">
+      <figure class="arch-s"><img src="img/suite.webp" alt="Вид на спальню через проём между двумя шкафами" loading="lazy"></figure>
       <h3>Арка</h3>
       <p>Второй этаж, отдельная спальня под старинным сводом. Самые тихие окна в доме: во двор.</p>
       <ul class="spec"><li>40 м²</li><li>до 3 гостей</li><li>от 65 € за ночь</li></ul>
       <button class="lnk" data-pick="Арка">Выбрать даты</button>
-    </div>
-  </div>
-  <div class="room" data-room="ter">
-    <figure class="arch-s"><img src="img/p18.webp" alt="Вид из окна на море и горы" loading="lazy"></figure>
-    <div class="room-b">
+    </article>
+    <article class="room" data-room="ter">
+      <figure class="arch-s"><img src="img/p18.webp" alt="Вид из окна на море и горы" loading="lazy"></figure>
       <h3>Терраса</h3>
-      <p>Мансарда с собственной террасой на крыше. Отсюда видно крепость Святого Ивана и звёзды над заливом.</p>
+      <p>Мансарда с террасой на крыше. Отсюда видно крепость Святого Ивана и звёзды над заливом.</p>
       <ul class="spec"><li>55 м²</li><li>до 4 гостей</li><li>от 95 € за ночь</li></ul>
       <button class="lnk" data-pick="Терраса">Выбрать даты</button>
-    </div>
-  </div>
-  <div class="room rev" data-room="lod">
-    <figure class="arch-s"><img src="img/p16.webp" alt="Спальня с белым бельём и мягким светом" loading="lazy"></figure>
-    <div class="room-b">
+    </article>
+    <article class="room" data-room="lod">
+      <figure class="arch-s"><img src="img/p16.webp" alt="Спальня с белым бельём и мягким светом" loading="lazy"></figure>
       <h3>Лоджия Бока</h3>
       <p>Две спальни и венецианская лоджия. Для семьи или двух пар, которые едут вместе.</p>
       <ul class="spec"><li>80 м²</li><li>до 5 гостей</li><li>от 140 € за ночь</li></ul>
       <button class="lnk" data-pick="Лоджия Бока">Выбрать даты</button>
-    </div>
+    </article>
+  </div>
+  <div class="amen">
+    <h3>В каждом апартаменте</h3>
+    <ul>
+      <li>Кухня с кофемашиной и местным мёдом к завтраку</li>
+      <li>Бельё из льна, полотенца для пляжа</li>
+      <li>Кондиционер и быстрый Wi-Fi, 300 Мбит/с</li>
+      <li>Встреча у Морских ворот, помощь с багажом</li>
+      <li>Уборка раз в три дня</li>
+      <li>Ранний заезд с 11:00, если свободно</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ДЕТАЛИ ДОМА -->
+<section class="det" id="details">
+  <div class="det-h">
+    <h2 class="h2">Детали дома</h2>
+    <p>Мы ничего не меняли без нужды. Ставни те же, лестница та же — только перекрасили и укрепили.</p>
+  </div>
+  <div class="det-g">
+    <figure class="d1"><img src="img/shutter.webp" alt="Старые деревянные ставни на каменной стене" loading="lazy"><figcaption>Ставни красим каждую весну, как и двести лет назад</figcaption></figure>
+    <figure class="d2"><img src="img/steps.webp" alt="Каменная лестница узкой улицы Старого города" loading="lazy"><figcaption>Улица к дому: 42 ступени от Морских ворот</figcaption></figure>
+    <figure class="d3"><img src="img/lamp.webp" alt="Кованый фонарь на углу каменного дома с зелёными ставнями" loading="lazy"><figcaption>Фонарь у входа горит всю ночь</figcaption></figure>
   </div>
 </section>
 
@@ -110,11 +138,22 @@
 
 <!-- ОТЗЫВЫ -->
 <section class="rev-s" id="reviews" aria-label="Отзывы гостей">
-  <figure class="q" id="q">
-    <blockquote id="qt">Проснулись от колоколов — лучший будильник в жизни. Мила оставила домашний пршут и вино.</blockquote>
-    <figcaption id="qa">Анна, Москва. Жила в «Капитанской»</figcaption>
-  </figure>
-  <div class="q-nav"><button id="qp" aria-label="Предыдущий отзыв">‹</button><span id="qn">1 / 5</span><button id="qx" aria-label="Следующий отзыв">›</button></div>
+  <div class="rv-l">
+    <p class="rv-n">9,7</p>
+    <p class="rv-c">из 10 по 386 отзывам гостей</p>
+    <dl class="rv-t">
+      <div><dt>Booking.com</dt><dd>9,7</dd></div>
+      <div><dt>Airbnb</dt><dd>4,96 из 5</dd></div>
+      <div><dt>Google</dt><dd>4,9 из 5</dd></div>
+    </dl>
+  </div>
+  <div class="rv-r">
+    <figure class="q" id="q">
+      <blockquote id="qt">Проснулись от колоколов — лучший будильник в жизни. Мила оставила домашний пршут и вино.</blockquote>
+      <figcaption id="qa">Анна, Москва. Жила в «Капитанской»</figcaption>
+    </figure>
+    <div class="q-nav"><button id="qp" aria-label="Предыдущий отзыв">‹</button><span id="qn">1 / 5</span><button id="qx" aria-label="Следующий отзыв">›</button></div>
+  </div>
 </section>
 
 <!-- БРОНИРОВАНИЕ -->
@@ -156,6 +195,6 @@
 </footer>
 
 <script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/lenis.min.js"></script>
-<script src="app.js?v=11"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>

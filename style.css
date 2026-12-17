@@ -130,3 +130,73 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 @media (prefers-reduced-motion:reduce){.arch{clip-path:none}.hero{height:100svh}.arch img,.place-img img{transform:none}}
 .arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(18,26,23,.55));opacity:var(--sh,0)}
+
+/* ===== Редакция v4: плотнее, без пустот ===== */
+.intro{padding:clamp(110px,11vw,170px) var(--pad) clamp(80px,8vw,130px);align-items:center;row-gap:60px}
+.intro-l{grid-column:1/7}
+.intro-l .intro-t{font-size:clamp(26px,2.4vw,38px)}
+.intro-s{margin-top:28px;max-width:46ch;color:var(--ink-2)}
+.intro-l .facts{margin-top:clamp(40px,5vw,70px)}
+.intro-c{grid-column:8/13;position:relative;height:clamp(520px,48vw,760px)}
+.ic-a{position:absolute;right:0;top:0;width:62%;height:84%}
+.ic-b{position:absolute;left:0;bottom:0;width:58%;aspect-ratio:4/3;border:10px solid var(--stone);margin:0}
+.ic-b figcaption,.det figcaption{margin-top:10px;font-size:13px;color:var(--ink-2)}
+.ic-b img{height:auto;aspect-ratio:4/3}
+
+.rooms{padding:clamp(40px,5vw,80px) var(--pad) clamp(90px,9vw,140px)}
+.r-head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;margin-bottom:clamp(44px,5vw,70px)}
+.r-head .h2{grid-column:1/7;margin:0;text-align:left}
+.r-head p{grid-column:8/13;color:var(--ink-2);max-width:44ch}
+.r-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,32px)}
+.room{display:flex;flex-direction:column;align-items:stretch;margin:0}
+.room .arch-s{aspect-ratio:3/4;width:100%}
+.room h3{font-size:clamp(28px,2.3vw,38px);margin:24px 0 12px}
+.room p{font-size:15px;line-height:1.55;flex:1}
+.room .spec{margin:18px 0 20px;gap:6px 18px;font-size:13px;padding-top:14px;border-top:1px solid rgba(23,32,29,.14)}
+.room .lnk{align-self:flex-start}
+.amen{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:clamp(70px,7vw,110px);padding:clamp(30px,3vw,46px) 0 0;border-top:1px solid rgba(23,32,29,.18)}
+.amen h3{grid-column:1/4;font:400 clamp(24px,2vw,32px)/1.1 var(--f-d)}
+.amen ul{grid-column:4/13;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px 32px;font-size:15px}
+.amen li{padding-left:22px;position:relative}
+.amen li::before{content:"";position:absolute;left:0;top:.45em;width:9px;height:11px;border:1px solid var(--bronze);border-bottom:0;border-radius:5px 5px 0 0}
+
+.det{padding:0 var(--pad) clamp(100px,10vw,160px)}
+.det-h{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;margin-bottom:clamp(40px,4vw,60px)}
+.det-h .h2{grid-column:1/7}
+.det-h p{grid-column:8/13;color:var(--ink-2);max-width:44ch}
+.det-g{display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:clamp(18px,2vw,32px);align-items:end}
+.det-g figure{margin:0}
+.det-g .d1 img,.det-g .d3 img{aspect-ratio:3/4;height:auto}
+.det-g .d2 img{aspect-ratio:3/2;height:auto}
+.det-g .d3{align-self:start}
+
+.rev-s{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;text-align:left;padding:clamp(90px,10vw,150px) var(--pad);align-items:center}
+.rv-l{grid-column:1/5}
+.rv-n{font:400 clamp(110px,13vw,220px)/.8 var(--f-d);color:var(--shutter)}
+.rv-c{margin-top:18px;font-size:15px;color:var(--ink-2)}
+.rv-t{margin-top:34px;max-width:340px}
+.rv-t div{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid rgba(23,32,29,.2);font-size:15px}
+.rv-t dd{color:var(--shutter)}
+.rv-r{grid-column:6/13}
+.rev-s .q{margin:0;max-width:none;min-height:clamp(220px,18vw,280px)}
+.rev-s .q blockquote{font-size:clamp(28px,3vw,46px)}
+.rev-s .q-nav{justify-content:flex-start}
+
+.book{padding:clamp(90px,10vw,150px) var(--pad)}
+
+@media (max-width:900px){
+  .intro-l,.intro-c,.r-head .h2,.r-head p,.det-h .h2,.det-h p,.amen h3,.amen ul,.rv-l,.rv-r{grid-column:1/-1}
+  .intro-c{height:120vw}
+  .r-grid{grid-template-columns:1fr 1fr;row-gap:48px}
+  .room .arch-s{width:100%}
+  .room p{font-size:14px}
+  .amen ul{grid-template-columns:1fr}
+  .det-g{grid-template-columns:1fr 1fr}
+  .det-g .d2{grid-column:1/-1;grid-row:1}
+  .rev-s{grid-template-columns:1fr}
+  .rv-n{font-size:110px}
+  .intro-l .facts{grid-template-columns:repeat(3,1fr);gap:14px}
+  .intro-l .facts dt{font-size:30px}.intro-l .facts dd{font-size:12px}
+  .room h3{font-size:26px;margin:18px 0 8px}
+  .intro-c{height:110vw}
+}
