@@ -1,129 +1,200 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Casa Kotor — апартаменты в Старом городе Котора</title>
-<meta name="description" content="Четыре апартамента в доме капитана внутри стен Старого города. Бронирование напрямую, без комиссии сервисов.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23e9e6e1%22/%3E%3Crect x=%226%22 y=%225%22 width=%229%22 height=%2222%22 fill=%22%2336503f%22/%3E%3Crect x=%2217%22 y=%225%22 width=%229%22 height=%2222%22 fill=%22%2336503f%22/%3E%3C/svg%3E">
+<meta name="description" content="Четыре апартамента в каменном доме 1647 года внутри крепостных стен Котора. Бронирование напрямую у хозяйки, без комиссии.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Forum&family=Commissioner:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Commissioner:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231F3A33'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11' fill='none' stroke='%23E9E8E3' stroke-width='2'/%3E%3C/svg%3E">
 </head>
-<body data-tod="day">
-<a class="skip" href="#main">К содержанию</a>
+<body>
 
-<header class="hd">
-  <a class="logo" href="#top">Casa Kotor</a>
-  <nav class="nav" aria-label="Разделы"><a href="#okna">Окна</a><a href="#direct">Без комиссии</a><a href="#put">Как дойти</a></nav>
-  <a class="btn sm" href="#bron">Забронировать</a>
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Casa Kotor — наверх">Casa Kotor</a>
+  <nav class="nav-l" aria-label="Разделы">
+    <a href="#rooms">Апартаменты</a><a href="#day">День в Которе</a><a href="#place">Расположение</a><a href="#book">Бронирование</a>
+  </nav>
+  <a class="nav-cta" href="#book">Выбрать даты</a>
 </header>
 
-<main id="main">
-<section class="hero" id="top">
-  <div class="hero-t">
-    <p class="kick">Дом капитана Ивелича, 1763. Старый город Котора, внутри крепостных стен.</p>
-    <p class="brand" aria-hidden="true">Casa<br>Kotor</p>
-    <h1 id="h1" aria-live="polite">Откройте ставни.</h1>
-    <p class="lead" id="lead">За ними — залив, крыши и колокола церкви Святого Луки. Четыре апартамента, бронирование напрямую: без комиссии сервисов.</p>
-    <div class="cta"><a class="btn" href="#okna">Выбрать окно</a><a class="btn ghost" href="#bron">Даты и цены</a></div>
+<main id="top">
+<!-- ГЕРОЙ: арка раскрывается во весь экран -->
+<section class="hero" id="hero">
+  <div class="hero-pin">
+    <p class="hero-k">Старый город, Котор<br>с 1647 года</p>
+    <h1 class="hero-t">Casa<br>Kotor</h1>
+    <figure class="arch" id="arch"><img src="img/mist.webp" alt="Утро в Бока-Которском заливе: каменные дома и колокольня отражаются в спокойной воде" fetchpriority="high"></figure>
+    <p class="hero-s">Четыре апартамента в каменном доме внутри крепостных стен. В двух минутах от Морских ворот.</p>
+    <a class="hero-cue" href="#intro">Листайте</a>
   </div>
-  <div class="hero-w">
-    <figure class="wall" id="wall">
-      <img class="wall-i" src="img/shutter.webp" alt="Старые деревянные ставни на каменной стене" width="2400" height="3200">
-      <div class="view" id="view" aria-hidden="true"><img id="viewImg" src="img/house.webp" alt=""></div>
-      <button class="sh l" id="shL" type="button" aria-controls="view" aria-pressed="false" aria-label="Открыть ставни"></button>
-      <button class="sh r" id="shR" type="button" aria-hidden="true" tabindex="-1"></button>
-      <span class="push" id="push" aria-hidden="true">нажмите на ставни</span>
+</section>
+
+<section class="intro" id="intro">
+  <div class="intro-l">
+    <p class="intro-t">Толстые стены, которые держат прохладу в августе. Утро под колокола церкви Святого Луки. Вечером — терраса и залив за крышами. Мы принимаем гостей так, как принимали бы друзей: напрямую, без посредников.</p>
+    <p class="intro-s">Дом построил капитан Божо Ивелич в 1763 году. Мы — его потомки в шестом поколении — восстановили своды, ставни и каменную лестницу и оставили четыре апартамента для гостей.</p>
+    <dl class="facts">
+      <div><dt>9,7</dt><dd>средняя оценка, 386 отзывов</dd></div>
+      <div><dt>0&nbsp;€</dt><dd>комиссии при бронировании напрямую</dd></div>
+      <div><dt>1 час</dt><dd>обычно столько ждать ответа Милы</dd></div>
+    </dl>
+  </div>
+  <div class="intro-c">
+    <figure class="ic-a arch-s"><img src="img/balcony.webp" alt="Каменный фасад с кованым балконом и цветами" loading="lazy"></figure>
+    <figure class="ic-b"><img src="img/lion.webp" alt="Каменный лев на набережной Пераста, за ним остров в заливе" loading="lazy"><figcaption>Пераст — 20 минут на лодке</figcaption></figure>
+  </div>
+</section>
+
+<!-- АПАРТАМЕНТЫ -->
+<section class="rooms" id="rooms">
+  <div class="r-head">
+    <h2 class="h2">Апартаменты</h2>
+    <p>Четыре разных квартиры в одном доме: от комнаты для двоих до этажа с лоджией для семьи. Цена ниже, чем на сервисах, — потому что без комиссии.</p>
+  </div>
+  <div class="r-grid">
+    <article class="room" data-room="cap">
+      <figure class="arch-s"><img src="img/canopy.webp" alt="Спальня с кроватью под белым балдахином" loading="lazy"></figure>
+      <h3>Капитанская</h3>
+      <p>Первый этаж с окнами на площадь. Кровать под балдахином и каменная ниша, где капитан держал судовые журналы.</p>
+      <ul class="spec"><li>28 м²</li><li>до 2 гостей</li><li>от 45 € за ночь</li></ul>
+      <button class="lnk" data-pick="Капитанская">Выбрать даты</button>
+    </article>
+    <article class="room" data-room="arka">
+      <figure class="arch-s"><img src="img/suite.webp" alt="Вид на спальню через проём между двумя шкафами" loading="lazy"></figure>
+      <h3>Арка</h3>
+      <p>Второй этаж, отдельная спальня под старинным сводом. Самые тихие окна в доме: во двор.</p>
+      <ul class="spec"><li>40 м²</li><li>до 3 гостей</li><li>от 65 € за ночь</li></ul>
+      <button class="lnk" data-pick="Арка">Выбрать даты</button>
+    </article>
+    <article class="room" data-room="ter">
+      <figure class="arch-s"><img src="img/p18.webp" alt="Вид из окна на море и горы" loading="lazy"></figure>
+      <h3>Терраса</h3>
+      <p>Мансарда с террасой на крыше. Отсюда видно крепость Святого Ивана и звёзды над заливом.</p>
+      <ul class="spec"><li>55 м²</li><li>до 4 гостей</li><li>от 95 € за ночь</li></ul>
+      <button class="lnk" data-pick="Терраса">Выбрать даты</button>
+    </article>
+    <article class="room" data-room="lod">
+      <figure class="arch-s"><img src="img/p16.webp" alt="Спальня с белым бельём и мягким светом" loading="lazy"></figure>
+      <h3>Лоджия Бока</h3>
+      <p>Две спальни и венецианская лоджия. Для семьи или двух пар, которые едут вместе.</p>
+      <ul class="spec"><li>80 м²</li><li>до 5 гостей</li><li>от 140 € за ночь</li></ul>
+      <button class="lnk" data-pick="Лоджия Бока">Выбрать даты</button>
+    </article>
+  </div>
+  <div class="amen">
+    <h3>В каждом апартаменте</h3>
+    <ul>
+      <li>Кухня с кофемашиной и местным мёдом к завтраку</li>
+      <li>Бельё из льна, полотенца для пляжа</li>
+      <li>Кондиционер и быстрый Wi-Fi, 300 Мбит/с</li>
+      <li>Встреча у Морских ворот, помощь с багажом</li>
+      <li>Уборка раз в три дня</li>
+      <li>Ранний заезд с 11:00, если свободно</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ДЕТАЛИ ДОМА -->
+<section class="det" id="details">
+  <div class="det-h">
+    <h2 class="h2">Детали дома</h2>
+    <p>Мы ничего не меняли без нужды. Ставни те же, лестница та же — только перекрасили и укрепили.</p>
+  </div>
+  <div class="det-g">
+    <figure class="d1"><img src="img/shutter.webp" alt="Старые деревянные ставни на каменной стене" loading="lazy"><figcaption>Ставни красим каждую весну, как и двести лет назад</figcaption></figure>
+    <figure class="d2"><img src="img/steps.webp" alt="Каменная лестница узкой улицы Старого города" loading="lazy"><figcaption>Улица к дому: 42 ступени от Морских ворот</figcaption></figure>
+    <figure class="d3"><img src="img/lamp.webp" alt="Кованый фонарь на углу каменного дома с зелёными ставнями" loading="lazy"><figcaption>Фонарь у входа горит всю ночь</figcaption></figure>
+  </div>
+</section>
+
+<!-- ДЕНЬ В КОТОРЕ -->
+<section class="day" id="day">
+  <h2 class="h2">День в Которе</h2>
+  <ol class="day-l">
+    <li><figure><img src="img/court.webp" alt="Узкая улица Старого города, над ней на верёвках висят мётлы" loading="lazy"></figure><time>07:00</time><p>Пустые улицы и запах кофе. Город ещё принадлежит местным.</p></li>
+    <li><figure><img src="img/house.webp" alt="Каменный дом на берегу залива" loading="lazy"></figure><time>12:30</time><p>Лодка до Пераста отходит от набережной в пяти минутах от дома.</p></li>
+    <li><figure><img src="img/dusk.webp" alt="Закат над Бока-Которским заливом" loading="lazy"></figure><time>19:40</time><p>Закат лучше всего смотреть с крепостных стен или с нашей террасы.</p></li>
+    <li><figure><img src="img/roofs.webp" alt="Черепичные крыши Старого города сверху" loading="lazy"></figure><time>23:00</time><p>Площади пустеют, крыши остывают. Слышно только море.</p></li>
+  </ol>
+</section>
+
+<!-- РАСПОЛОЖЕНИЕ -->
+<section class="place" id="place">
+  <figure class="place-img"><img src="img/bay.webp" alt="Вид на Котор и залив с крепостной стены" loading="lazy"></figure>
+  <div class="place-b">
+    <h2 class="h2">Старый город за порогом</h2>
+    <p>Дом стоит на тихой площади у церкви Святого Луки. Машины сюда не заезжают — встретим у ворот и донесём чемоданы.</p>
+    <table class="dist">
+      <tr><th>Морские ворота</th><td>2 мин пешком</td></tr>
+      <tr><th>Набережная и лодки до Пераста</th><td>5 мин</td></tr>
+      <tr><th>Подъём к крепости Святого Ивана</th><td>8 мин</td></tr>
+      <tr><th>Аэропорт Тиват, трансфер 25 €</th><td>15 мин</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="rev-s" id="reviews" aria-label="Отзывы гостей">
+  <div class="rv-l">
+    <p class="rv-n">9,7</p>
+    <p class="rv-c">из 10 по 386 отзывам гостей</p>
+    <dl class="rv-t">
+      <div><dt>Booking.com</dt><dd>9,7</dd></div>
+      <div><dt>Airbnb</dt><dd>4,96 из 5</dd></div>
+      <div><dt>Google</dt><dd>4,9 из 5</dd></div>
+    </dl>
+  </div>
+  <div class="rv-r">
+    <figure class="q" id="q">
+      <blockquote id="qt">Проснулись от колоколов — лучший будильник в жизни. Мила оставила домашний пршут и вино.</blockquote>
+      <figcaption id="qa">Анна, Москва. Жила в «Капитанской»</figcaption>
     </figure>
-    <div class="tod" role="group" aria-label="Время суток за окном">
-      <p class="now" id="now"></p>
-      <div class="tod-b">
-        <button type="button" data-t="morning">утро</button><button type="button" data-t="day">день</button><button type="button" data-t="evening">вечер</button><button type="button" data-t="night">ночь</button>
-      </div>
-    </div>
+    <div class="q-nav"><button id="qp" aria-label="Предыдущий отзыв">‹</button><span id="qn">1 / 5</span><button id="qx" aria-label="Следующий отзыв">›</button></div>
   </div>
 </section>
 
-<section class="okna" id="okna">
-  <div class="wrap">
-    <div class="ok-h">
-      <h2>Четыре квартиры — четыре окна</h2>
-      <p>Выбирают обычно по виду. Поэтому показываем не только кровать, но и что за окном: где колокола, где тишина, где залив.</p>
-    </div>
-    <div class="apts" id="apts"></div>
-    <div class="incl">
-      <h3>В каждой квартире</h3>
-      <ul><li>Кухня с кофемашиной и местный мёд к завтраку</li><li>Льняное бельё и полотенца для пляжа</li><li>Кондиционер и Wi-Fi 300 Мбит/с</li><li>Уборка раз в три дня</li><li>Ранний заезд с 11:00, если квартира свободна</li></ul>
-    </div>
+<!-- БРОНИРОВАНИЕ -->
+<section class="book" id="book">
+  <div class="book-l">
+    <h2 class="h2">Напишите Миле</h2>
+    <p>Выберите апартамент и даты — посчитаем стоимость сразу. Мила подтвердит бронь сама, обычно в течение часа. Минимум две ночи.</p>
+    <figure class="arch-s sm"><img src="img/alley.webp" alt="Каменная улочка Старого города" loading="lazy"></figure>
   </div>
-</section>
-
-<figure class="mist" aria-hidden="true"><img src="img/mist.webp" alt="" loading="lazy"><figcaption>Утро в Бока-Которском заливе. Отсюда до дома — двенадцать минут пешком.</figcaption></figure>
-
-<section class="direct" id="direct">
-  <div class="wrap dr-g">
-    <div>
-      <h2>Напрямую дешевле. На размер комиссии.</h2>
-      <p>Сервисы бронирования берут с хозяина 15–18 %, и эта сумма сидит в цене. Здесь её нет: та же квартира, те же даты, деньги остаются у вас.</p>
+  <form class="form" id="form" novalidate>
+    <label>Апартамент
+      <select id="fr" name="room">
+        <option value="45">Капитанская — 45 € за ночь</option>
+        <option value="65">Арка — 65 € за ночь</option>
+        <option value="95">Терраса — 95 € за ночь</option>
+        <option value="140">Лоджия Бока — 140 € за ночь</option>
+      </select>
+    </label>
+    <div class="row">
+      <label>Заезд<input type="date" id="fi" name="in" required></label>
+      <label>Выезд<input type="date" id="fo" name="out" required></label>
     </div>
-    <div class="cmp" aria-label="Сравнение цен: пять ночей в квартире «Арка» в июле">
-      <p class="cmp-t">«Арка», 5 ночей в июле</p>
-      <div class="bar"><span style="--w:100%"></span><b>на сервисе</b><em>399 €</em></div>
-      <div class="bar me"><span style="--w:82%"></span><b>напрямую</b><em>325 €</em></div>
-      <p class="cmp-s">Разница 74 € — это ужин на террасе в Перасте на двоих. И ещё немного останется.</p>
-    </div>
-  </div>
-</section>
-
-<section class="put" id="put">
-  <div class="wrap put-g">
-    <figure class="put-f"><img src="img/steps.webp" alt="Каменная улица со ступенями в Старом городе Котора" loading="lazy"></figure>
-    <div>
-      <h2>42 ступени от Морских ворот</h2>
-      <p>Машины в Старый город не заезжают. Мила встретит вас у ворот и поможет донести чемоданы.</p>
-      <ol class="route">
-        <li><b>Морские ворота</b><span>здесь встречаем</span></li>
-        <li><b>Площадь Оружия</b><span>1 минута, часовая башня</span></li>
-        <li><b>Церковь Святого Луки</b><span>2 минуты, колокола в 7 утра</span></li>
-        <li><b>Наша дверь</b><span>42 ступени вверх, зелёные ставни</span></li>
-      </ol>
-      <p class="more">Аэропорт Тиват — 15 минут, трансфер 25 €. Лодка до Пераста — 5 минут от дома.</p>
-    </div>
-  </div>
-</section>
-
-<section class="bron" id="bron">
-  <div class="wrap br-g">
-    <div class="br-l">
-      <h2>Напишите Миле</h2>
-      <p>Выберите квартиру и даты — посчитаем сразу. Мила подтвердит бронь сама, обычно в течение часа. Минимум две ночи.</p>
-      <label for="apt">Квартира</label>
-      <select id="apt"></select>
-      <div class="cal" id="cal" aria-label="Календарь: выберите заезд и выезд"></div>
-      <p class="legend"><i class="bk"></i>занято <i class="sel"></i>ваши даты</p>
-    </div>
-    <form class="form" id="form" novalidate>
-      <div class="sum" id="sum" aria-live="polite"><p>Выберите даты заезда и выезда в календаре.</p></div>
-      <label for="fn">Имя</label>
-      <input id="fn" autocomplete="name" required>
-      <label for="fc">Телефон, WhatsApp или Telegram</label>
-      <input id="fc" required>
-      <p class="err" id="ferr" hidden></p>
-      <button class="btn" type="submit">Отправить запрос</button>
-    </form>
-    <div class="ok" id="ok" hidden tabindex="-1"></div>
-  </div>
+    <label>Имя<input type="text" name="name" autocomplete="name" required></label>
+    <label>Телефон или e-mail<input type="text" name="contact" autocomplete="email" required></label>
+    <div class="sum"><span id="sn">Выберите даты</span><strong id="ss">—</strong></div>
+    <button class="btn" type="submit">Отправить запрос</button>
+    <p class="note" id="fm" role="status"></p>
+  </form>
 </section>
 </main>
 
-<footer class="ft">
-  <div class="wrap ft-g">
-    <p class="ft-logo">Casa Kotor</p>
-    <p>Стари-Град, Котор, Черногория.<br>Демо-проект студии noise. Компания вымышленная. Фото: Wikimedia Commons (CC BY, CC BY-SA) и CC0 — <a href="img/CREDITS.txt">авторы и лицензии</a>.</p>
+<footer class="foot">
+  <p class="foot-t">Casa Kotor</p>
+  <div class="foot-c">
+    <p>Стари-Град 000, Котор, Черногория 85330</p>
+    <p><a href="tel:+38232000000">+382 32 000 000</a><br><a href="mailto:hello@casakotor.example">hello@casakotor.example</a></p>
+    <p>Демо-проект студии noise. Компания вымышленная.<br><a href="img/CREDITS.txt">Фото: авторы и лицензии</a></p>
   </div>
 </footer>
 
-<script src="app.js?v=11"></script>
+<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/lenis.min.js"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>
